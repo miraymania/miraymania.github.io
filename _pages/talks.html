@@ -15,6 +15,8 @@ author_profile: true
 
 <div class="talks">
 
+{% for post in site.talks reversed %}
+
   <div class="talk-item">
     {{ post.citation }}
   </div>
