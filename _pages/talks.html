@@ -15,17 +15,9 @@ author_profile: true
 
 <div class="talks">
 
-{% for post in site.talks reversed %}
-
   <div class="talk-item">
     {{ post.citation }}
   </div>
 {% endfor %}
-    {% if site.talks.size > 0 %}
-  {% for post in site.talks reversed %}
-    {% if post.type == "Invited Talk" %}
-      {% include archive-single-talk.html %}
-    {% endif %}
-  {% endfor %}
 
 </div>
