@@ -21,6 +21,14 @@ author_profile: true
     {{ post.citation }}
   </div>
 
+  {% if site.talks.size > 0 %}
 {% endfor %}
+  
+  {% for post in site.talks reversed %}
+    {% if post.type == "Invited Talk" %}
+      {% include archive-single-talk.html %}
+    {% endif %}
+  {% endfor %}
+
 
 </div>
