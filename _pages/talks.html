@@ -20,15 +20,12 @@ author_profile: true
   <div class="talk-item">
     {{ post.citation }}
   </div>
-
-  {% if site.talks.size > 0 %}
 {% endfor %}
-  
+    {% if site.talks.size > 0 %}
   {% for post in site.talks reversed %}
     {% if post.type == "Invited Talk" %}
       {% include archive-single-talk.html %}
     {% endif %}
   {% endfor %}
-
 
 </div>
